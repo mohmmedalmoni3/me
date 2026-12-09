@@ -95,6 +95,39 @@ export default function ProjectsSection() {
             </motion.article>
           ))}
         </div>
+
+        <div className="mt-24 border-t border-line pt-16">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+            className="max-w-xl"
+          >
+            <div className="font-display text-xs uppercase tracking-[0.24em] text-mist">{dict.paidProducts.label}</div>
+            <h3 className="mt-4 font-display text-3xl md:text-4xl font-bold text-ink">{dict.paidProducts.title}</h3>
+            <p className="mt-4 text-[0.95rem] text-ink/60 leading-relaxed">{dict.paidProducts.sub}</p>
+          </motion.div>
+
+          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
+            {dict.paidProducts.items.map((product, i) => (
+              <motion.article
+                key={product.title}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6, delay: (i % 4) * 0.05, ease: [0.16, 1, 0.3, 1] }}
+                className="group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-colors duration-200 hover:border-line-hi"
+              >
+                <span className="font-display text-[10px] uppercase tracking-[0.08em] text-mist border border-line rounded-full px-2.5 py-1">
+                  {product.category}
+                </span>
+                <h4 className="mt-6 font-display text-xl md:text-2xl font-bold text-ink">{product.title}</h4>
+                <p className="mt-3 text-[0.86rem] leading-relaxed text-ink/55">{product.desc}</p>
+              </motion.article>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

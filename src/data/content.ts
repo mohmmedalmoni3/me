@@ -242,9 +242,14 @@ export const content: Record<Lang, Dict> = {
         {
           title: 'TRY Audio',
           category: 'Audio Editing',
-          desc: 'TRY Audio is a streamlined audio-processing workspace built to make professional sound shaping more approachable. Its 10-band equalizer gives you detailed tonal control, while noise reduction and a noise gate help tame unwanted background sound. A compressor and limiter provide practical control over dynamics and peaks, and low-latency performance is designed to keep monitoring and recording responsive. Whether you are refining a voice for streaming, preparing a recording, or balancing everyday audio, TRY Audio brings essential tools together in a clear workflow that helps you work toward a polished sound.',
+          desc: `🎧 TRY Audio is a complete audio-processing workspace built to make professional sound shaping clear and effortless.
+🎚️ Precise tonal control: use the 10-band equalizer to fine-tune balance and detail across your sound.
+🌫️ Cleaner recordings: noise reduction and a noise gate help reduce unwanted background sound and noise between audio.
+🎛️ Balanced dynamics: the compressor and limiter give you practical control over volume dynamics and peaks.
+⚡ Responsive workflow: low-latency performance is designed for smooth monitoring and recording.
+🎙️ Ready for your content: prepare polished audio for streaming, recording, or everyday listening in one clear workspace.`,
           price: '$49.90 USD',
-          image: '/projects/try-audio-product.png',
+          image: '/projects/بوستر TRY Audio بتصميم نيون بنفسجي احترافي.png',
           features: ['10-Band Equalizer', 'Noise Reduction', 'Noise Gate', 'Compressor', 'Limiter', 'Low Latency Performance'],
         },
       ],
@@ -313,9 +318,14 @@ export const content: Record<Lang, Dict> = {
         {
           title: 'TRY Audio',
           category: 'تحرير الصوت',
-          desc: 'TRY Audio مساحة متكاملة لمعالجة الصوت صُممت لتجعل تشكيل الصوت الاحترافي أوضح وأسهل. يمنحك المعادل ذو 10 نطاقات تحكماً دقيقاً في التوازن والنبرة، بينما تساعد أدوات خفض الضوضاء وبوابة الضوضاء على الحد من الأصوات الخلفية غير المرغوبة. ويوفر الضاغط ومحدد الذروة تحكماً عملياً بديناميكية الصوت والقمم، مع أداء منخفض الكمون صُمم ليحافظ على استجابة سلسة أثناء المراقبة والتسجيل. سواء كنت تجهز صوتك للبث، أو تعمل على تسجيل، أو تضبط مقاطع صوتية للاستخدام اليومي، يجمع TRY Audio الأدوات الأساسية في تجربة واضحة تساعدك على الوصول إلى نتيجة متوازنة ومصقولة.',
-          price: '49.90 دولار أمريكي',
-          image: '/projects/try-audio-product.png',
+          desc: `🎧 TRY Audio مساحة متكاملة لمعالجة الصوت، صُمّمت لتجعل تشكيل الصوت الاحترافي أوضح وأسهل.
+🎚️ تحكّم دقيق بالنبرة: معادل صوتي من 10 نطاقات يساعدك على ضبط التوازن والتفاصيل الصوتية.
+🌫️ صوت أنقى: أدوات خفض الضوضاء وبوابة الضوضاء تحدّ من الأصوات الخلفية غير المرغوبة والضجيج بين المقاطع.
+🎛️ ديناميكية متوازنة: الضاغط ومحدد الذروة يمنحانك تحكماً عملياً بمستوى الصوت والقمم.
+⚡ استجابة سلسة: أداء منخفض الكمون مصمم للمراقبة والتسجيل مع استجابة سريعة.
+🎙️ جاهز لعملك اليومي: حضّر صوتك للبث أو التسجيل أو الاستماع اليومي ضمن تجربة واضحة تساعدك على الوصول إلى نتيجة متوازنة ومصقولة.`,
+          price: '$49.90 USD',
+          image: '/projects/بوستر TRY Audio بتصميم نيون بنفسجي احترافي.png',
           features: ['معادل صوتي بعشرة نطاقات', 'خفض الضوضاء', 'بوابة الضوضاء', 'ضاغط صوتي', 'محدد الذروة', 'أداء منخفض الكمون'],
         },
       ],

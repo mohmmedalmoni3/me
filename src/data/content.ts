@@ -44,7 +44,7 @@ export interface Dict {
     tabs: { frontend: string; backend: string; other: string };
   };
   projects: { label: string; title: string; sub: string; viewLive: string; items: Project[] };
-  paidProducts: { label: string; title: string; sub: string; items: { title: string; category: string; desc: string }[] };
+  paidProducts: { label: string; title: string; sub: string; items: { title: string; category: string; desc: string; price: string; image: string; features: string[] }[] };
   experience: { label: string; title: string; items: ExperienceItem[] };
   contact: {
     label: string;
@@ -242,7 +242,10 @@ export const content: Record<Lang, Dict> = {
         {
           title: 'TRY Audio',
           category: 'Audio Editing',
-          desc: 'A focused audio editing experience designed to make working with sound feel clear and approachable. TRY Audio keeps the creative process simple, helping you shape your audio with confidence and focus on the result.',
+          desc: 'TRY Audio is a streamlined audio-processing workspace built to make professional sound shaping more approachable. Its 10-band equalizer gives you detailed tonal control, while noise reduction and a noise gate help tame unwanted background sound. A compressor and limiter provide practical control over dynamics and peaks, and low-latency performance is designed to keep monitoring and recording responsive. Whether you are refining a voice for streaming, preparing a recording, or balancing everyday audio, TRY Audio brings essential tools together in a clear workflow that helps you work toward a polished sound.',
+          price: '$49.90 USD',
+          image: '/projects/try-audio-product.png',
+          features: ['10-Band Equalizer', 'Noise Reduction', 'Noise Gate', 'Compressor', 'Limiter', 'Low Latency Performance'],
         },
       ],
     },
@@ -310,7 +313,10 @@ export const content: Record<Lang, Dict> = {
         {
           title: 'TRY Audio',
           category: 'تحرير الصوت',
-          desc: 'تجربة عملية لتحرير الصوت صُممت لتجعل التعامل مع المقاطع الصوتية أوضح وأسهل. يمنحك TRY Audio مساحة عمل مريحة تساعدك على تشكيل الصوت والتركيز على النتيجة النهائية بسلاسة.',
+          desc: 'TRY Audio مساحة متكاملة لمعالجة الصوت صُممت لتجعل تشكيل الصوت الاحترافي أوضح وأسهل. يمنحك المعادل ذو 10 نطاقات تحكماً دقيقاً في التوازن والنبرة، بينما تساعد أدوات خفض الضوضاء وبوابة الضوضاء على الحد من الأصوات الخلفية غير المرغوبة. ويوفر الضاغط ومحدد الذروة تحكماً عملياً بديناميكية الصوت والقمم، مع أداء منخفض الكمون صُمم ليحافظ على استجابة سلسة أثناء المراقبة والتسجيل. سواء كنت تجهز صوتك للبث، أو تعمل على تسجيل، أو تضبط مقاطع صوتية للاستخدام اليومي، يجمع TRY Audio الأدوات الأساسية في تجربة واضحة تساعدك على الوصول إلى نتيجة متوازنة ومصقولة.',
+          price: '49.90 دولار أمريكي',
+          image: '/projects/try-audio-product.png',
+          features: ['معادل صوتي بعشرة نطاقات', 'خفض الضوضاء', 'بوابة الضوضاء', 'ضاغط صوتي', 'محدد الذروة', 'أداء منخفض الكمون'],
         },
       ],
     },

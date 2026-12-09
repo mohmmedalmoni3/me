@@ -119,11 +119,11 @@ export default function ProjectsSection() {
                 transition={{ duration: 0.6, delay: (i % 4) * 0.05, ease: [0.16, 1, 0.3, 1] }}
                 className="group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-colors duration-200 hover:border-line-hi"
               >
-                <span className="font-display text-[10px] uppercase tracking-[0.08em] text-mist border border-line rounded-full px-2.5 py-1">
-                  {product.category}
+                <span className="block">
+                  <img src={product.image} alt={product.title} loading="lazy" className="mb-5 aspect-[16/9] w-full rounded-xl object-cover" /> <span className="font-display text-[10px] uppercase tracking-[0.08em] text-mist border border-line rounded-full px-2.5 py-1">{product.category}</span><span className="font-display text-sm font-semibold tracking-wide text-ink">{product.price}</span>
                 </span>
                 <h4 className="mt-6 font-display text-xl md:text-2xl font-bold text-ink">{product.title}</h4>
-                <p className="mt-3 text-[0.86rem] leading-relaxed text-ink/55">{product.desc}</p>
+                <p className="mt-3 text-[0.86rem] leading-relaxed text-ink/55">{product.desc}</p><div className="mt-5 flex flex-wrap gap-2">{product.features.map((feature) => (<span key={feature} className="font-display text-[10px] uppercase tracking-[0.05em] text-ink/60 border border-line rounded-full px-2.5 py-1">{feature}</span>))}</div>
               </motion.article>
             ))}
           </div>

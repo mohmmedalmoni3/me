@@ -44,6 +44,7 @@ export interface Dict {
     tabs: { frontend: string; backend: string; other: string };
   };
   projects: { label: string; title: string; sub: string; viewLive: string; items: Project[] };
+  paidProducts: { label: string; title: string; sub: string; items: { title: string; category: string; desc: string }[] };
   experience: { label: string; title: string; items: ExperienceItem[] };
   contact: {
     label: string;
@@ -233,6 +234,18 @@ export const content: Record<Lang, Dict> = {
       viewLive: 'Live Site',
       items: projectsEn,
     },
+    paidProducts: {
+      label: 'Paid Products',
+      title: 'Products Built with Purpose',
+      sub: 'Independent software products, presented separately from client and portfolio work.',
+      items: [
+        {
+          title: 'TRY Audio',
+          category: 'Audio Editing',
+          desc: 'A focused audio editing experience designed to make working with sound feel clear and approachable. TRY Audio keeps the creative process simple, helping you shape your audio with confidence and focus on the result.',
+        },
+      ],
+    },
     experience: { label: 'Experience', title: "Where I've Built", items: experienceEn },
     contact: {
       label: 'Contact',
@@ -288,6 +301,18 @@ export const content: Record<Lang, Dict> = {
       sub: 'بعض الأشياء التي بنيتها — بعضها للعملاء، بعضها للمتعة، وكلها منشورة فعلياً.',
       viewLive: 'زيارة الموقع',
       items: projectsAr,
+    },
+    paidProducts: {
+      label: 'منتجات مدفوعة',
+      title: 'برامج صُممت بعناية',
+      sub: 'منتجات برمجية مستقلة، معروضة في قسم منفصل عن المشاريع والأعمال المنفذة للعملاء.',
+      items: [
+        {
+          title: 'TRY Audio',
+          category: 'تحرير الصوت',
+          desc: 'تجربة عملية لتحرير الصوت صُممت لتجعل التعامل مع المقاطع الصوتية أوضح وأسهل. يمنحك TRY Audio مساحة عمل مريحة تساعدك على تشكيل الصوت والتركيز على النتيجة النهائية بسلاسة.',
+        },
+      ],
     },
     experience: { label: 'الخبرة', title: 'أين عملت', items: experienceAr },
     contact: {

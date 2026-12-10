@@ -252,7 +252,20 @@ export const content: Record<Lang, Dict> = {
           image: '/projects/بوستر TRY Audio بتصميم نيون بنفسجي احترافي.png',
           features: ['10-Band Equalizer', 'Noise Reduction', 'Noise Gate', 'Compressor', 'Limiter', 'Low Latency Performance'],
         },
-      ],
+              {
+          title: 'TRY Hacking',
+          category: 'Ethical Cybersecurity',
+          desc: `🛡️ TRY Hacking is an educational experience in ethical cybersecurity, designed to build a responsible, structured understanding of security testing.
+🧪 Learn safely: practice concepts in isolated labs or on systems you own or have explicit permission to test.
+🔍 Understand vulnerabilities: learn the fundamentals of identifying, assessing, and clearly documenting security risks.
+📋 Practical reporting: organize findings so they can be reviewed and remediated effectively.
+🔐 A defensive mindset: turn what you learn into better protection and reduced risk for authorized systems.
+🎓 Built for responsible learning: combines foundational knowledge with disciplined practice and respect for privacy and authorization.`,
+          price: '$70 USD',
+          image: '',
+          features: ['Authorized lab learning', 'Cybersecurity fundamentals', 'Risk assessment', 'Finding documentation', 'Defensive practices'],
+        },
+],
     },
     experience: { label: 'Experience', title: "Where I've Built", items: experienceEn },
     contact: {
@@ -328,7 +341,20 @@ export const content: Record<Lang, Dict> = {
           image: '/projects/بوستر TRY Audio بتصميم نيون بنفسجي احترافي.png',
           features: ['معادل صوتي بعشرة نطاقات', 'خفض الضوضاء', 'بوابة الضوضاء', 'ضاغط صوتي', 'محدد الذروة', 'أداء منخفض الكمون'],
         },
-      ],
+              {
+          title: 'TRY Hacking',
+          category: 'الأمن السيبراني الأخلاقي',
+          desc: `🛡️ TRY Hacking تجربة تعليمية في الأمن السيبراني الأخلاقي، تساعدك على فهم مبادئ اختبار الأمان بأسلوب مسؤول ومنظّم.
+🧪 تعلّم آمن: طبّق المفاهيم ضمن مختبرات معزولة أو أنظمة تملكها أو لديك تصريح صريح باختبارها.
+🔍 فهم نقاط الضعف: تعرّف على أساسيات رصد المخاطر وتقييمها وتوثيق النتائج بوضوح.
+📋 تقارير عملية: نظّم ملاحظاتك ونتائج التقييم لتسهيل مراجعتها ومعالجة المشكلات.
+🔐 عقلية دفاعية: استخدم ما تتعلّمه لتحسين الحماية وتقليل المخاطر على الأنظمة المصرّح بها.
+🎓 مناسب للتعلّم المسؤول: يجمع بين المعرفة والتطبيق المنضبط مع احترام الخصوصية والتصريح.`,
+          price: '$70 USD',
+          image: '',
+          features: ['التعلّم في مختبرات مصرّح بها', 'أساسيات الأمن السيبراني', 'تقييم المخاطر', 'توثيق النتائج', 'ممارسات دفاعية'],
+        },
+],
     },
     experience: { label: 'الخبرة', title: 'أين عملت', items: experienceAr },
     contact: {

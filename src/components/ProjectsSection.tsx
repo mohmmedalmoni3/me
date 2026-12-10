@@ -120,7 +120,7 @@ export default function ProjectsSection() {
                 className={`group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-colors duration-200 hover:border-line-hi ${dict.paidProducts.items.length === 1 ? 'md:col-span-2' : ''}`}
               >
                 <div className="mb-5">
-                  <img src={product.image} alt={product.title} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover" />
+                  <img src={product.image || undefined} alt={product.title} loading="lazy" className="aspect-[16/9] w-full rounded-xl bg-black/20 object-cover" />
                   <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
                     <span className="font-display text-[10px] uppercase tracking-[0.08em] text-mist border border-line rounded-full px-2.5 py-1">{product.category}</span>
                     <span className="font-display text-2xl md:text-3xl font-bold tracking-wide text-ink">{product.price}</span>

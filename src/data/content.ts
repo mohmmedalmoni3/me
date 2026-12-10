@@ -262,7 +262,7 @@ export const content: Record<Lang, Dict> = {
 🔐 A defensive mindset: turn what you learn into better protection and reduced risk for authorized systems.
 🎓 Built for responsible learning: combines foundational knowledge with disciplined practice and respect for privacy and authorization.`,
           price: '$70 USD',
-          image: '',
+          image: '/projects/try-hacking.webp',
           features: ['Authorized lab learning', 'Cybersecurity fundamentals', 'Risk assessment', 'Finding documentation', 'Defensive practices'],
         },
 ],
@@ -351,7 +351,7 @@ export const content: Record<Lang, Dict> = {
 🔐 عقلية دفاعية: استخدم ما تتعلّمه لتحسين الحماية وتقليل المخاطر على الأنظمة المصرّح بها.
 🎓 مناسب للتعلّم المسؤول: يجمع بين المعرفة والتطبيق المنضبط مع احترام الخصوصية والتصريح.`,
           price: '$70 USD',
-          image: '',
+          image: '/projects/try-hacking.webp',
           features: ['التعلّم في مختبرات مصرّح بها', 'أساسيات الأمن السيبراني', 'تقييم المخاطر', 'توثيق النتائج', 'ممارسات دفاعية'],
         },
 ],

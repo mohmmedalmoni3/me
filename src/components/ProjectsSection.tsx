@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, ShieldCheck } from 'lucide-react';
 import { useLang } from '../context/LangContext';
 
 function ProjectThumb({ src, alt }: { src: string; alt: string }) {
@@ -120,7 +120,17 @@ export default function ProjectsSection() {
                 className={`group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-colors duration-200 hover:border-line-hi ${dict.paidProducts.items.length === 1 ? 'md:col-span-2' : ''}`}
               >
                 <div className="mb-5">
-                  <img src={product.image || undefined} alt={product.title} loading="lazy" className="aspect-[16/9] w-full rounded-xl bg-black/20 object-cover" />
+                  {product.image ? (
+                    <img src={product.image} alt={product.title} loading="lazy" className="aspect-[16/9] w-full rounded-xl bg-black/20 object-cover" />
+                  ) : (
+                    <div
+                      role="img"
+                      aria-label={product.title}
+                      className="relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-[radial-gradient(ellipse_at_center,_rgba(147,51,234,0.24),_transparent_58%),linear-gradient(135deg,_#171329,_#090912)]"
+                    >
+                      <ShieldCheck aria-hidden="true" className="h-14 w-14 text-violet-300/80 drop-shadow-[0_0_24px_rgba(168,85,247,0.45)]" />
+                    </div>
+                  )}
                   <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
                     <span className="font-display text-[10px] uppercase tracking-[0.08em] text-mist border border-line rounded-full px-2.5 py-1">{product.category}</span>
                     <span className="font-display text-2xl md:text-3xl font-bold tracking-wide text-ink">{product.price}</span>

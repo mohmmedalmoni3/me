@@ -117,7 +117,7 @@ export default function ProjectsSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.6, delay: (i % 4) * 0.05, ease: [0.16, 1, 0.3, 1] }}
-                className="group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-colors duration-200 hover:border-line-hi"
+                className={`group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-colors duration-200 hover:border-line-hi ${dict.paidProducts.items.length === 1 ? 'md:col-span-2' : ''}`}
               >
                 <div className="mb-5">
                   <img src={product.image} alt={product.title} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover" />

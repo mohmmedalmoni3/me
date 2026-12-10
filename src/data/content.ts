@@ -275,6 +275,23 @@ export const content: Record<Lang, Dict> = {
           image: '/projects/try-hacking.webp',
           features: ['Authorized lab learning', 'Cybersecurity fundamentals', 'Risk assessment', 'Finding documentation', 'Defensive practices'],
         },
+
+        {
+          slug: 'try-reco',
+          hint: 'Record, stream, edit, and share your screen, games, webcam, and audio in one AI-assisted studio.',
+          title: 'TRY Reco',
+          category: 'AI Recording & Streaming',
+          desc: `🎬 TRY Reco brings screen recording, streaming, editing, and sharing together in one flexible studio.
+🖥️ Capture your way: record your screen, a game, a selected window, or your camera for tutorials, gameplay, and presentations.
+🎙️ Clear audio control: manage microphone and system sound as part of your recording workflow.
+📺 High-quality output: configure recordings up to 1080p at 60 FPS for smooth, detailed video.
+🤖 AI-assisted workflow: intelligent tools help streamline the process of preparing and polishing your content.
+✂️ Create and refine: edit recordings with built-in tools, then prepare them to share.
+🚀 Made for creators: keep capture, editing, and sharing in one convenient workspace.`,
+          price: '$55 USD',
+          image: '/projects/try-reco.webp',
+          features: ['Screen & Game Capture', 'Webcam Recording', 'Microphone & System Audio', 'AI-Assisted Tools', 'Built-in Editing', 'Instant Sharing', 'Up to 1080p 60 FPS'],
+        },
 ],
     },
     experience: { label: 'Experience', title: "Where I've Built", items: experienceEn },
@@ -373,6 +390,23 @@ export const content: Record<Lang, Dict> = {
           price: '$70 USD',
           image: '/projects/try-hacking.webp',
           features: ['التعلّم في مختبرات مصرّح بها', 'أساسيات الأمن السيبراني', 'تقييم المخاطر', 'توثيق النتائج', 'ممارسات دفاعية'],
+        },
+
+        {
+          slug: 'try-reco',
+          hint: 'سجّل وابث وحرّر وشارك الشاشة والألعاب والصوت من استوديو واحد مدعوم بأدوات ذكية.',
+          title: 'TRY Reco',
+          category: 'التسجيل والبث الذكي',
+          desc: `🎬 يجمع TRY Reco تسجيل الشاشة والبث والتحرير والمشاركة ضمن مساحة عمل واحدة ومرنة.
+🖥️ سجّل بالطريقة التي تناسبك: التقط الشاشة أو الألعاب أو نافذة محددة أو الكاميرا للشروحات والعروض والمحتوى.
+🎙️ تحكّم بالصوت: أدرج صوت الميكروفون وصوت النظام ضمن إعدادات التسجيل.
+📺 جودة واضحة وسلسة: اضبط التسجيل حتى دقة 1080p بمعدل 60 إطارًا في الثانية.
+🤖 سير عمل مدعوم بالذكاء الاصطناعي: تساعد الأدوات الذكية على تسهيل تجهيز المحتوى وتحسينه.
+✂️ حرّر ونقّح: استخدم أدوات التحرير المدمجة لمراجعة تسجيلاتك وإعدادها للمشاركة.
+🚀 مصمم لصنّاع المحتوى: اجمع الالتقاط والتحرير والمشاركة في تجربة عملية واحدة.`,
+          price: '$55 USD',
+          image: '/projects/try-reco.webp',
+          features: ['تسجيل الشاشة والألعاب', 'تسجيل الكاميرا', 'الميكروفون وصوت النظام', 'أدوات مدعومة بالذكاء الاصطناعي', 'تحرير مدمج', 'مشاركة سريعة', 'حتى 1080p و60 إطارًا/ث'],
         },
 ],
     },

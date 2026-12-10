@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight, ArrowLeft, ShieldCheck } from 'lucide-react';
 import { useLang } from '../context/LangContext';
 
 function ProjectThumb({ src, alt }: { src: string; alt: string }) {
@@ -29,7 +29,7 @@ function ProjectThumb({ src, alt }: { src: string; alt: string }) {
 }
 
 export default function ProjectsSection() {
-  const { dict } = useLang();
+  const { dict, isRtl } = useLang();
 
   return (
     <section id="work" className="relative z-10 bg-bg py-28 md:py-32 border-t border-line">
@@ -111,13 +111,15 @@ export default function ProjectsSection() {
 
           <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-5">
             {dict.paidProducts.items.map((product, i) => (
-              <motion.article
-                key={product.title}
+              <motion.a
+                key={product.slug}
+                href={`/?product=${product.slug}`}
+                aria-label={`${product.title}. ${dict.paidProducts.viewDetails}`}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.6, delay: (i % 4) * 0.05, ease: [0.16, 1, 0.3, 1] }}
-                className={`group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-colors duration-200 hover:border-line-hi ${dict.paidProducts.items.length === 1 ? 'md:col-span-2' : ''}`}
+                className={`group relative block overflow-hidden rounded-2xl border border-line bg-panel p-6 md:p-8 transition-all duration-200 hover:border-line-hi hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 ${dict.paidProducts.items.length === 1 ? 'md:col-span-2' : ''}`}
               >
                 <div className="mb-5">
                   {product.image ? (
@@ -137,8 +139,12 @@ export default function ProjectsSection() {
                   </div>
                 </div>
                 <h4 className="mt-6 font-display text-xl md:text-2xl font-bold text-ink">{product.title}</h4>
-                <div className="mt-3 whitespace-pre-line text-[0.86rem] leading-relaxed text-ink/70">{product.desc}</div><div className="mt-5 flex flex-wrap gap-2">{product.features.map((feature) => (<span key={feature} className="font-display text-[10px] uppercase tracking-[0.05em] text-ink/60 border border-line rounded-full px-2.5 py-1">{feature}</span>))}</div>
-              </motion.article>
+                <p className="mt-3 min-h-12 text-[0.9rem] leading-relaxed text-ink/65">{product.hint}</p>
+                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-violet-300 transition-colors group-hover:text-violet-200">
+                  {dict.paidProducts.viewDetails}
+                  {dict.paidProducts.items.length > 0 && (isRtl ? <ArrowLeft size={16} /> : <ArrowUpRight size={16} />)}
+                </span>
+              </motion.a>
             ))}
           </div>
         </div>

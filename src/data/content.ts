@@ -44,7 +44,7 @@ export interface Dict {
     tabs: { frontend: string; backend: string; other: string };
   };
   projects: { label: string; title: string; sub: string; viewLive: string; items: Project[] };
-  paidProducts: { label: string; title: string; sub: string; items: { title: string; category: string; desc: string; price: string; image: string; features: string[] }[] };
+  paidProducts: { label: string; title: string; sub: string; viewDetails: string; backToProducts: string; detailsHeading: string; featuresHeading: string; contactWhatsApp: string; whatsappMessage: string; items: { slug: string; hint: string; title: string; category: string; desc: string; price: string; image: string; features: string[] }[] };
   experience: { label: string; title: string; items: ExperienceItem[] };
   contact: {
     label: string;
@@ -238,8 +238,16 @@ export const content: Record<Lang, Dict> = {
       label: 'Paid Products',
       title: 'Products Built with Purpose',
       sub: 'Independent software products, presented separately from client and portfolio work.',
+      viewDetails: 'View full product details',
+      backToProducts: 'Back to paid products',
+      detailsHeading: 'Product details',
+      featuresHeading: 'Key features',
+      contactWhatsApp: 'Ask about this product on WhatsApp',
+      whatsappMessage: "Hello, I'm interested in {product}. Please share the purchase details.",
       items: [
         {
+          slug: 'try-audio',
+          hint: 'Shape cleaner, more balanced audio for streaming and recording.',
           title: 'TRY Audio',
           category: 'Audio Editing',
           desc: `🎧 TRY Audio is a complete audio-processing workspace built to make professional sound shaping clear and effortless.
@@ -253,6 +261,8 @@ export const content: Record<Lang, Dict> = {
           features: ['10-Band Equalizer', 'Noise Reduction', 'Noise Gate', 'Compressor', 'Limiter', 'Low Latency Performance'],
         },
               {
+          slug: 'try-hacking',
+          hint: 'Build ethical security testing skills in authorized, isolated labs.',
           title: 'TRY Hacking',
           category: 'Ethical Cybersecurity',
           desc: `🛡️ TRY Hacking is an educational experience in ethical cybersecurity, designed to build a responsible, structured understanding of security testing.
@@ -327,8 +337,16 @@ export const content: Record<Lang, Dict> = {
       label: 'منتجات مدفوعة',
       title: 'برامج صُممت بعناية',
       sub: 'منتجات برمجية مستقلة، معروضة في قسم منفصل عن المشاريع والأعمال المنفذة للعملاء.',
+      viewDetails: 'عرض تفاصيل المنتج',
+      backToProducts: 'العودة إلى المنتجات المدفوعة',
+      detailsHeading: 'تفاصيل المنتج',
+      featuresHeading: 'أبرز المزايا',
+      contactWhatsApp: 'استفسر عن المنتج عبر واتساب',
+      whatsappMessage: 'مرحبًا، أنا مهتم بمنتج {product}. أرسل لي تفاصيل الشراء من فضلك.',
       items: [
         {
+          slug: 'try-audio',
+          hint: 'حسّن نقاء صوتك وتوازنه للبث والتسجيل بأدوات معالجة متكاملة.',
           title: 'TRY Audio',
           category: 'تحرير الصوت',
           desc: `🎧 TRY Audio مساحة متكاملة لمعالجة الصوت، صُمّمت لتجعل تشكيل الصوت الاحترافي أوضح وأسهل.
@@ -342,6 +360,8 @@ export const content: Record<Lang, Dict> = {
           features: ['معادل صوتي بعشرة نطاقات', 'خفض الضوضاء', 'بوابة الضوضاء', 'ضاغط صوتي', 'محدد الذروة', 'أداء منخفض الكمون'],
         },
               {
+          slug: 'try-hacking',
+          hint: 'تعلّم اختبار الأمان السيبراني في مختبرات آمنة وبإذنٍ صريح.',
           title: 'TRY Hacking',
           category: 'الأمن السيبراني الأخلاقي',
           desc: `🛡️ TRY Hacking تجربة تعليمية في الأمن السيبراني الأخلاقي، تساعدك على فهم مبادئ اختبار الأمان بأسلوب مسؤول ومنظّم.

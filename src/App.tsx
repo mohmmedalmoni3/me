@@ -11,9 +11,14 @@ import ProjectsSection from './components/ProjectsSection';
 import ExperienceSection from './components/ExperienceSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
+import ProductDetailPage from './components/ProductDetailPage';
 
 function Shell() {
-  const { isRtl } = useLang();
+  const { isRtl, dict } = useLang();
+  const productSlug = new URLSearchParams(window.location.search).get('product');
+  const product = dict.paidProducts.items.find((item) => item.slug === productSlug);
+  if (product) return <ProductDetailPage product={product} />;
+
   return (
     <div className={isRtl ? 'font-arabic' : 'font-display'}>
       <CustomCursor />
